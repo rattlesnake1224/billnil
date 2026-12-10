@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BillNil — From Total to Nil</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #07130e;
+      --card: #0e2219;
+      --border: #193b2c;
+      --accent: #00d26a;
+      --text: #eef6f1;
+      --muted: #9eb7aa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top left, #0e291e 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 48px 24px 56px;
+      flex: 1;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 13px;
+      border: 1px solid var(--border);
+    }
+    .brand-name {
+      font-weight: 700;
+      font-size: 1.15rem;
+      letter-spacing: -0.01em;
+    }
+    .brand-tag {
+      font-size: 0.78rem;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      font-weight: 600;
+    }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+    h1 span { color: var(--accent); }
+    .subtitle {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-bottom: 24px;
+    }
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 34px;
+    }
+    .pill {
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(0, 210, 106, 0.1);
+      border: 1px solid rgba(0, 210, 106, 0.28);
+      color: #c9f7df;
+      font-size: 0.82rem;
+      font-weight: 500;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .card h2 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+    .card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .steps {
+      background: rgba(14, 34, 25, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 34px;
+    }
+    .steps-title {
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .steps-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+    }
+    .step-num {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 0.85rem;
+    }
+    .step-text {
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      background: var(--accent);
+      color: #052014;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--muted);
+      font-size: 0.85rem;
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="brand">
+      <img src="icon.png" alt="BillNil App Icon" />
+      <div>
+        <div class="brand-name">BillNil</div>
+        <div class="brand-tag">From Total to Nil &middot; Offline Bill Splitter</div>
+      </div>
+    </div>
+
+    <h1>Split Receipts in Seconds.<br /><span>Track Payments Until Nil.</span></h1>
+    <p class="subtitle">
+      BillNil keeps your receipts, line items, and settlements 100% local on your device—with
+      on-device OCR, 166 world currencies, corporate work claims, and DuitNow / PayNow QR support.
+    </p>
+
+    <div class="pills">
+      <span class="pill">100% Offline &amp; Local SQLite</span>
+      <span class="pill">166 World Currencies</span>
+      <span class="pill">DuitNow &amp; PayNow QR</span>
+      <span class="pill">Corporate Work Claims</span>
+      <span class="pill">Encrypted .billnil Backups</span>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Private &amp; Local</h2>
+        <p>No user accounts or cloud databases. Your receipts and ledgers stay in local SQLite storage on your phone.</p>
+      </div>
+      <div class="card">
+        <h2>On-Device OCR</h2>
+        <p>Scan receipts and itemize totals using Google ML Kit directly on your device—even in Airplane Mode.</p>
+      </div>
+      <div class="card">
+        <h2>Smart Tax &amp; Travel</h2>
+        <p>Handles SST, GST, VAT-inclusive receipts, multi-currency conversion, and corporate work claim tracking.</p>
+      </div>
+    </div>
+
+    <section class="steps" aria-label="How BillNil works">
+      <div class="steps-title">How It Works</div>
+      <div class="steps-row">
+        <div>
+          <div class="step-num">1. Scan or Snap</div>
+          <div class="step-text">Capture any receipt or PDF; on-device OCR extracts items, tax, and service charge.</div>
+        </div>
+        <div>
+          <div class="step-num">2. Assign &amp; Split</div>
+          <div class="step-text">Split by item, share, or equal shares—or log it as a reimbursable Work Claim.</div>
+        </div>
+        <div>
+          <div class="step-num">3. Settle to Nil</div>
+          <div class="step-text">Share DuitNow / PayNow payment cards and track every ringgit or dollar until nil.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <a class="btn" href="privacy.html">Read Privacy Policy</a>
+      <a class="btn btn-secondary" href="mailto:billnil.support@gmail.com">Support Email</a>
+      <a class="btn btn-secondary" href="https://github.com/rattlesnake1224">Developer on GitHub</a>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 BillNil (<code>com.billnil.billnil</code>) &middot;
+    <a href="privacy.html">Privacy Policy</a> &middot;
+    <a href="mailto:billnil.support@gmail.com">billnil.support@gmail.com</a>
+  </footer>
+</body>
+</html>

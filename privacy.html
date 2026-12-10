@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BillNil Privacy Policy</title>
+  <link rel="icon" type="image/png" href="icon.png" />
+  <style>
+    :root {
+      --bg: #07130e;
+      --card: #0e2219;
+      --border: #193b2c;
+      --accent: #00d26a;
+      --text: #eef6f1;
+      --muted: #9eb7aa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    .doc {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+    }
+    .back {
+      display: inline-block;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.9rem;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 24px; }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 24px 0; }
+    h2 { font-size: 1.15rem; color: var(--accent); margin: 24px 0 8px; }
+    p, li { color: #dce8e1; font-size: 0.97rem; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.88em;
+    }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <article class="doc">
+    <a class="back" href="index.html">&larr; Back to BillNil</a>
+    <h1>BillNil Privacy Policy</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 7, 2026<br />
+      <strong>App Name:</strong> BillNil (<code>com.billnil.billnil</code>)
+    </p>
+    <hr />
+
+    <h2>1. Overview (Offline-First &amp; Private by Design)</h2>
+    <p>
+      BillNil is designed as an <strong>offline-first</strong> bill-splitting and personal receipt ledger.
+      We do <strong>not</strong> operate user accounts, cloud databases, or analytics servers, and we do
+      <strong>not</strong> sell or rent your personal financial data.
+    </p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>
+      All receipts, line items, friend names, payment profiles (e.g. DuitNow/PayNow QR images),
+      work claim profiles, and settlement records are stored <strong>exclusively on your device</strong>
+      in a local SQLite database and app-private storage.
+    </p>
+    <ul>
+      <li>You can export or delete your data at any time via <strong>Settings &rarr; Data &amp; Storage</strong> or by uninstalling the app.</li>
+    </ul>
+
+    <h2>3. Permissions &amp; How They Are Used</h2>
+    <ul>
+      <li><strong>Camera:</strong> Used only when you tap to scan a receipt, payment slip, or QR code. OCR text recognition runs <strong>100% on-device</strong> using Google ML Kit.</li>
+      <li><strong>Photos / Files (System Photo Picker):</strong> Used only when you explicitly choose an image, PDF, or <code>.billnil</code> backup file to import. BillNil does not scan your photo library in the background.</li>
+      <li><strong>Location (Optional, Opt-In):</strong> Disabled by default. When you explicitly enable Location Assistance, your coordinates (or photo EXIF coordinates) are used solely to query nearby restaurant names via <strong>OpenStreetMap (Nominatim / Overpass API)</strong> and determine regional tax defaults. Your location is never tracked or stored on any BillNil server.</li>
+      <li><strong>Bluetooth Low Energy (Optional):</strong> Used only when you initiate offline peer-to-peer bill sharing with nearby friends.</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <ul>
+      <li><strong>Google Mobile Ads (AdMob):</strong> BillNil offers optional rewarded video ads (e.g., to earn NilCoins). When an ad is requested, the Google Mobile Ads SDK may collect device identifiers (such as the Advertising ID), IP address, and basic ad interaction diagnostics in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. You can reset or limit Advertising ID tracking anytime in your device settings.</li>
+      <li><strong>Exchange Rate Lookup (<code>open.er-api.com</code>):</strong> Fetches public currency exchange rates without sending any personal or receipt data.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>
+      BillNil is not directed at children under 13 and does not knowingly collect personal information from children.
+    </p>
+
+    <h2>6. Contact</h2>
+    <p>
+      For privacy questions or data deletion requests, please email
+      <a href="mailto:billnil.support@gmail.com">billnil.support@gmail.com</a>
+      or reach out via the <strong>Help &amp; About &rarr; Report a Bug / Feedback</strong> screen in the app.
+    </p>
+  </article>
+</body>
+</html>
